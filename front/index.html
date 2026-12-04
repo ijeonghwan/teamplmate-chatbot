@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#22634b">
+  <meta name="description" content="회의록과 팀 규칙에서 근거를 찾는 팀 프로젝트 기록 도우미, 팀플메이트">
+  <title>팀플메이트 — 우리 팀의 기억을 연결하다</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%2322634b'/%3E%3Ctext x='9' y='29' font-size='27' fill='white'%3Et%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#message">질문 입력으로 건너뛰기</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="프로젝트 탐색">
+      <a class="brand" href="/" aria-label="팀플메이트 홈"><span class="brand-mark" aria-hidden="true">t<span>m</span></span><span>팀플메이트<small>TEAM PROJECT, CONNECTED.</small></span></a>
+      <div class="workspace"><span class="workspace-icon" aria-hidden="true">M</span><div><strong>모아봄 프로젝트</strong><small>가상 팀 · 실습용 워크스페이스</small></div></div>
+      <button id="new-chat" class="new-chat" type="button"><span aria-hidden="true">＋</span> 새 대화 시작</button>
+      <div class="side-heading">WORKSPACE</div>
+      <nav class="side-nav" aria-label="화면 탐색">
+        <button id="nav-chat" class="active" type="button" aria-current="page"><span aria-hidden="true">◫</span> 팀 기록에 질문하기 <span class="nav-dot"></span></button>
+        <button id="open-library" type="button"><span aria-hidden="true">▤</span> 문서 보관함 <span id="doc-count" class="count">0</span></button>
+      </nav>
+      <div class="side-heading topics-heading">이런 질문부터 시작해요</div>
+      <div class="side-prompts">
+        <button type="button" data-prompt="코드 리뷰와 PR 머지 규칙이 뭐야?">코드 리뷰 규칙 확인하기 <span>↗</span></button>
+        <button type="button" data-prompt="발표 자료와 시연 준비 담당자는 누구야?">발표 담당자 찾아보기 <span>↗</span></button>
+        <button type="button" data-prompt="로그인 기능을 제외한 이유는 뭐야?">결정한 이유 되짚어보기 <span>↗</span></button>
+      </div>
+      <div class="side-bottom"><div class="mini-note"><span class="note-symbol" aria-hidden="true">✳</span><strong>흩어진 기록이, 하나의 답으로.</strong><p>새 회의록을 추가하면<br>우리 팀의 기억도 함께 자라요.</p><button type="button" id="side-upload">문서 추가하기 <span>↗</span></button></div><div class="team"><span class="avatars" aria-hidden="true"><i>정</i><i>하</i></span><div><strong>정환 · 하나</strong><small>ChatBot Project / 2026</small></div></div></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div><span class="breadcrumb">워크스페이스</span><span class="slash">/</span><strong>팀 기록에 질문하기</strong></div><div class="top-actions"><span id="connection" class="connection">연결 확인 중</span><button type="button" id="export-chat" class="icon-button" title="대화 텍스트 내려받기" aria-label="대화 텍스트 내려받기">↓</button></div></header>
+      <div class="main-content">
+        <div class="page-heading"><div><div class="eyebrow">YOUR TEAM’S SHARED MEMORY</div><h1>기억은 메이트에게,<br class="mobile-break"> 우리는 다음 단계로.</h1><p>회의록, 팀 규칙, 결정 기록. 필요한 답을 근거와 함께 찾아보세요.</p></div><span class="heading-stamp" aria-hidden="true">t<span>✳</span></span></div>
+        <div class="chat-layout">
+          <section class="chat-card" aria-label="팀플메이트 대화">
+            <div class="chat-toolbar"><fieldset class="mode-control"><legend class="visually-hidden">답변 방식</legend><label><input type="radio" name="mode" value="rag" checked><span>문서 기반 답변</span></label><label><input type="radio" name="mode" value="search"><span>문서 검색</span></label><label><input type="radio" name="mode" value="chat"><span>일반 AI</span></label></fieldset><span class="private-note">팀 기록 도우미</span></div>
+            <div id="mode-note" class="mode-note" role="status">서버 상태를 확인하고 있어요.</div>
+            <div id="conversation" class="conversation" role="log" aria-label="대화 기록" aria-live="polite" aria-relevant="additions">
+              <div id="welcome" class="welcome"><div class="welcome-symbol" aria-hidden="true">✳</div><span class="welcome-label">안녕하세요, 팀플메이트예요</span><h2>“그때, 우리 어떻게 하기로 했지?”</h2><p>기억을 더듬는 대신, 팀의 기록에 물어보세요.<br>답변의 출처까지 함께 찾아드릴게요.</p><div class="prompt-grid"><button type="button" data-prompt="이번 프로젝트의 MVP 기능과 제외한 기능을 알려줘."><span class="prompt-icon" aria-hidden="true">◎</span><strong>프로젝트 범위</strong><small>이번 MVP에 무엇이 들어가나요?</small><span class="arrow" aria-hidden="true">↗</span></button><button type="button" data-prompt="코드 리뷰와 PR 머지 규칙이 뭐야?"><span class="prompt-icon peach" aria-hidden="true">⌘</span><strong>우리 팀의 약속</strong><small>리뷰와 머지는 어떻게 하나요?</small><span class="arrow" aria-hidden="true">↗</span></button><button type="button" data-prompt="발표 자료와 시연 준비 담당자는 누구야?"><span class="prompt-icon blue" aria-hidden="true">▦</span><strong>담당 업무 찾기</strong><small>누가 발표와 시연을 준비하나요?</small><span class="arrow" aria-hidden="true">↗</span></button><button type="button" data-prompt="로그인 기능을 제외한 이유는 뭐야?"><span class="prompt-icon yellow" aria-hidden="true">↳</span><strong>결정의 맥락</strong><small>왜 그렇게 결정했을까요?</small><span class="arrow" aria-hidden="true">↗</span></button></div></div>
+            </div>
+            <form id="chat-form" class="composer" action="/integrated-chat" method="post"><label for="message">팀 기록에 질문하기</label><div class="input-row"><textarea id="message" name="message" rows="2" maxlength="2000" required placeholder="예: 코드 리뷰 규칙과 담당자를 알려줘" aria-describedby="input-help"></textarea><button id="send" type="submit" aria-label="질문 보내기">↑</button></div><div class="composer-bottom"><span id="input-help">Enter 전송 · Shift + Enter 줄바꿈</span><span><span id="char-count">0</span> / 2,000</span></div></form>
+            <p class="chat-disclaimer">답변은 참고용입니다. 중요한 결정은 출처 문서와 팀원에게 확인해 주세요.</p>
+          </section>
+
+          <aside class="context-panel" aria-label="문서 및 답변 근거">
+            <section class="knowledge-card"><div class="panel-title"><h2>연결된 팀 기록</h2><span class="tiny-tag">KNOWLEDGE</span></div><p>아래 문서를 바탕으로 답을 찾아요.</p><div id="document-list" class="document-list"><p>문서를 불러오는 중…</p></div><button id="upload-toggle" class="upload-button" type="button">＋ 새 문서 추가</button><p class="data-notice">기본 문서는 직접 작성한 가상 팀 자료입니다.</p></section>
+            <section class="reference-card"><div class="panel-title"><h2>답변의 근거</h2><span id="ref-count" class="count">0</span></div><div id="references" class="references"><div class="empty-reference"><span aria-hidden="true">❝</span><p>질문을 보내면 참고한 문서와<br>원문이 여기에 표시돼요.</p></div></div></section>
+            <details class="search-settings"><summary>검색 설정</summary><label for="source-filter">검색할 문서</label><select id="source-filter" name="source"><option value="">전체 문서</option></select><label for="threshold">유사도 기준 <output id="threshold-value" for="threshold">0.22</output></label><input id="threshold" name="threshold" type="range" min="0" max="1" step="0.01" value="0.22"><p>유사도는 정답 확률이 아닙니다. 데모와 AI 임베딩의 점수는 서로 비교할 수 없어요.</p></details>
+          </aside>
+        </div>
+        <footer class="footer"><span>TEAMMATE <span aria-hidden="true">✳</span> 작은 기록, 더 나은 협업.</span><span>Built by 정환 &amp; 하나</span></footer>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="library-dialog" aria-labelledby="library-title"><div class="dialog-header"><div><div class="eyebrow">TEAM KNOWLEDGE</div><h2 id="library-title">문서 보관함</h2></div><button id="close-dialog" type="button" class="icon-button" aria-label="문서 보관함 닫기">×</button></div><p>회의록과 규칙을 연결해 팀의 기억을 넓혀보세요.</p><form id="upload-form" action="/upload" method="post" enctype="multipart/form-data"><label for="document-file">추가할 문서 (필수)</label><input id="document-file" name="file" type="file" accept=".txt,.md,.pdf" required aria-describedby="upload-help"><p id="upload-help">TXT · MD · PDF / 최대 5MB / 텍스트가 있는 PDF만 지원</p><label class="checkbox-label"><input id="replace-file" name="replace" type="checkbox"> 같은 이름의 기존 문서 교체</label><p id="privacy-note" class="privacy-note">데모 모드는 로컬에서 처리합니다. 실제 AI 모드에서는 업로드한 문서의 텍스트와 질문이 설정된 GMS 서비스로 전송됩니다.</p><button id="upload-submit" class="primary-button" type="submit">문서 연결하기</button></form><p id="upload-status" role="status" aria-live="polite"></p><h3>현재 연결된 문서</h3><div id="library-list"></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

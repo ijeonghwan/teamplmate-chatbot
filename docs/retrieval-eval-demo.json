@@ -1,0 +1,828 @@
+{
+  "mode": "demo",
+  "top_k": 4,
+  "default_threshold": 0.22,
+  "questions": 22,
+  "results": [
+    {
+      "threshold": 0.12,
+      "hit@1": 0.6666666666666666,
+      "recall@k": 0.7777777777777778,
+      "mrr": 0.7222222222222222,
+      "contains": 0.7777777777777778,
+      "reject": 0.75,
+      "details": [
+        {
+          "id": "A01",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.278)"
+        },
+        {
+          "id": "A02",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "03_킥오프_회의록.md (0.452)"
+        },
+        {
+          "id": "A03",
+          "type": "answerable",
+          "ok": false,
+          "rank": 2,
+          "top": "01_프로젝트_소개.md (0.363)"
+        },
+        {
+          "id": "A04",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "01_프로젝트_소개.md (0.485)"
+        },
+        {
+          "id": "A05",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.208)"
+        },
+        {
+          "id": "A06",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "04_API_합의사항.md (0.234)"
+        },
+        {
+          "id": "A07",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "04_API_합의사항.md (0.309)"
+        },
+        {
+          "id": "A08",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "05_발표_체크리스트.md (0.185)"
+        },
+        {
+          "id": "A09",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.266)"
+        },
+        {
+          "id": "A10",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.329)"
+        },
+        {
+          "id": "A11",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "03_킥오프_회의록.md (0.156)"
+        },
+        {
+          "id": "A12",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P01",
+          "type": "paraphrase",
+          "ok": true,
+          "rank": 1,
+          "top": "03_킥오프_회의록.md (0.179)"
+        },
+        {
+          "id": "P02",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P03",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "F01",
+          "type": "follow_up",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.264)"
+        },
+        {
+          "id": "F02",
+          "type": "follow_up",
+          "ok": true,
+          "rank": 1,
+          "top": "04_API_합의사항.md (0.245)"
+        },
+        {
+          "id": "F03",
+          "type": "follow_up",
+          "ok": false,
+          "rank": 2,
+          "top": "01_프로젝트_소개.md (0.382)"
+        },
+        {
+          "id": "U01",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U02",
+          "type": "unanswerable",
+          "ok": false,
+          "rank": 0,
+          "top": "05_발표_체크리스트.md (0.130)"
+        },
+        {
+          "id": "U03",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U04",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        }
+      ]
+    },
+    {
+      "threshold": 0.17,
+      "hit@1": 0.6666666666666666,
+      "recall@k": 0.7777777777777778,
+      "mrr": 0.7222222222222222,
+      "contains": 0.7222222222222222,
+      "reject": 1.0,
+      "details": [
+        {
+          "id": "A01",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.278)"
+        },
+        {
+          "id": "A02",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "03_킥오프_회의록.md (0.452)"
+        },
+        {
+          "id": "A03",
+          "type": "answerable",
+          "ok": false,
+          "rank": 2,
+          "top": "01_프로젝트_소개.md (0.363)"
+        },
+        {
+          "id": "A04",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "01_프로젝트_소개.md (0.485)"
+        },
+        {
+          "id": "A05",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.208)"
+        },
+        {
+          "id": "A06",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "04_API_합의사항.md (0.234)"
+        },
+        {
+          "id": "A07",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "04_API_합의사항.md (0.309)"
+        },
+        {
+          "id": "A08",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "05_발표_체크리스트.md (0.185)"
+        },
+        {
+          "id": "A09",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.266)"
+        },
+        {
+          "id": "A10",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.329)"
+        },
+        {
+          "id": "A11",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A12",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P01",
+          "type": "paraphrase",
+          "ok": true,
+          "rank": 1,
+          "top": "03_킥오프_회의록.md (0.179)"
+        },
+        {
+          "id": "P02",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P03",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "F01",
+          "type": "follow_up",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.264)"
+        },
+        {
+          "id": "F02",
+          "type": "follow_up",
+          "ok": true,
+          "rank": 1,
+          "top": "04_API_합의사항.md (0.245)"
+        },
+        {
+          "id": "F03",
+          "type": "follow_up",
+          "ok": false,
+          "rank": 2,
+          "top": "01_프로젝트_소개.md (0.382)"
+        },
+        {
+          "id": "U01",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U02",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U03",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U04",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        }
+      ]
+    },
+    {
+      "threshold": 0.22,
+      "hit@1": 0.5,
+      "recall@k": 0.6111111111111112,
+      "mrr": 0.5555555555555556,
+      "contains": 0.6111111111111112,
+      "reject": 1.0,
+      "details": [
+        {
+          "id": "A01",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.278)"
+        },
+        {
+          "id": "A02",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "03_킥오프_회의록.md (0.452)"
+        },
+        {
+          "id": "A03",
+          "type": "answerable",
+          "ok": false,
+          "rank": 2,
+          "top": "01_프로젝트_소개.md (0.363)"
+        },
+        {
+          "id": "A04",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "01_프로젝트_소개.md (0.485)"
+        },
+        {
+          "id": "A05",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A06",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "04_API_합의사항.md (0.234)"
+        },
+        {
+          "id": "A07",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "04_API_합의사항.md (0.309)"
+        },
+        {
+          "id": "A08",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A09",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.266)"
+        },
+        {
+          "id": "A10",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.329)"
+        },
+        {
+          "id": "A11",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A12",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P01",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P02",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P03",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "F01",
+          "type": "follow_up",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.264)"
+        },
+        {
+          "id": "F02",
+          "type": "follow_up",
+          "ok": true,
+          "rank": 1,
+          "top": "04_API_합의사항.md (0.245)"
+        },
+        {
+          "id": "F03",
+          "type": "follow_up",
+          "ok": false,
+          "rank": 2,
+          "top": "01_프로젝트_소개.md (0.382)"
+        },
+        {
+          "id": "U01",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U02",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U03",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U04",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        }
+      ]
+    },
+    {
+      "threshold": 0.27,
+      "hit@1": 0.2777777777777778,
+      "recall@k": 0.3333333333333333,
+      "mrr": 0.3055555555555556,
+      "contains": 0.3888888888888889,
+      "reject": 1.0,
+      "details": [
+        {
+          "id": "A01",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.278)"
+        },
+        {
+          "id": "A02",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "03_킥오프_회의록.md (0.452)"
+        },
+        {
+          "id": "A03",
+          "type": "answerable",
+          "ok": false,
+          "rank": 2,
+          "top": "01_프로젝트_소개.md (0.363)"
+        },
+        {
+          "id": "A04",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "01_프로젝트_소개.md (0.485)"
+        },
+        {
+          "id": "A05",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A06",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A07",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "04_API_합의사항.md (0.309)"
+        },
+        {
+          "id": "A08",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A09",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A10",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.329)"
+        },
+        {
+          "id": "A11",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A12",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P01",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P02",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P03",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "F01",
+          "type": "follow_up",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "F02",
+          "type": "follow_up",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "F03",
+          "type": "follow_up",
+          "ok": false,
+          "rank": 0,
+          "top": "01_프로젝트_소개.md (0.382)"
+        },
+        {
+          "id": "U01",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U02",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U03",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U04",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        }
+      ]
+    },
+    {
+      "threshold": 0.32,
+      "hit@1": 0.16666666666666666,
+      "recall@k": 0.16666666666666666,
+      "mrr": 0.16666666666666666,
+      "contains": 0.2222222222222222,
+      "reject": 1.0,
+      "details": [
+        {
+          "id": "A01",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A02",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "03_킥오프_회의록.md (0.452)"
+        },
+        {
+          "id": "A03",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "01_프로젝트_소개.md (0.363)"
+        },
+        {
+          "id": "A04",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "01_프로젝트_소개.md (0.485)"
+        },
+        {
+          "id": "A05",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A06",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A07",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A08",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A09",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A10",
+          "type": "answerable",
+          "ok": true,
+          "rank": 1,
+          "top": "02_팀_협업_규칙.md (0.329)"
+        },
+        {
+          "id": "A11",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "A12",
+          "type": "answerable",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P01",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P02",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "P03",
+          "type": "paraphrase",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "F01",
+          "type": "follow_up",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "F02",
+          "type": "follow_up",
+          "ok": false,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "F03",
+          "type": "follow_up",
+          "ok": false,
+          "rank": 0,
+          "top": "01_프로젝트_소개.md (0.382)"
+        },
+        {
+          "id": "U01",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U02",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U03",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        },
+        {
+          "id": "U04",
+          "type": "unanswerable",
+          "ok": true,
+          "rank": 0,
+          "top": "-"
+        }
+      ]
+    }
+  ]
+}
