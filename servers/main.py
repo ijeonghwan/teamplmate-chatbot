@@ -1,6 +1,6 @@
 """실행: 프로젝트 루트에서 python -m servers.main
 
-제공 FastAPI 서버의 5개 API를 유지하고, 설정·검색을 모듈로 분리했습니다.
+5개 기본 API를 제공하고, 설정·검색을 모듈로 분리했습니다.
 """
 import logging
 import mimetypes

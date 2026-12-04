@@ -116,11 +116,11 @@ flowchart LR
     R --> F
 ```
 
-- 제공 서버의 `/chat`, `/search`, `/integrated-chat`, `/upload`, `/documents`를 유지했습니다.
+- `/chat`, `/search`, `/integrated-chat`, `/upload`, `/documents` API를 제공합니다.
 - 서버 재시작 시 문서 SHA-256을 비교하여 바뀐 자료만 다시 임베딩합니다.
 - demo/live 및 임베딩 모델 설정이 다른 컬렉션은 분리합니다.
 - 유사도는 정답 확률이 아닙니다. 데모 문자 벡터와 AI 의미 벡터의 점수를 직접 비교하지 않습니다.
-- 제목 포함 600자 내외 청킹이며 긴 줄에는 80자 중첩이 적용됩니다. 원본 유틸의 짧은 마지막 줄 중첩 규칙도 유지합니다.
+- 제목 포함 600자 내외 청킹이며 긴 줄에는 80자 중첩이 적용됩니다. 짧은 마지막 줄 중첩 규칙도 적용합니다.
 - PDF는 텍스트 추출만 지원하며 OCR은 구현하지 않았습니다.
 
 ## 검증하기
@@ -149,8 +149,8 @@ flowchart LR
 - **검색 결과 없음**: 구체적인 주제어로 질문하거나 문서 필터·유사도 기준을 확인합니다.
 - **문서 수정 후 반영 안 됨**: 보관함에서 같은 이름으로 교체하거나 파일을 직접 수정한 경우 서버를 재시작합니다.
 
-## 참고 및 재사용 범위
+## 참고
 
-수업 제공 `Live/servers/document_utils.py`를 재사용하고 서버의 API·RAG 흐름을 확장했습니다. 제공 자료 PDF는 제출 폴더에 재배포하지 않습니다. 기술 구현은 [FastAPI 정적 파일 문서](https://fastapi.tiangolo.com/tutorial/static-files/)와 [MDN Fetch 문서](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)를 참고했습니다.
+문서 청킹 유틸(`servers/document_utils.py`)과 기본 API 구성은 SSAFY 실습 코드를 바탕으로 했습니다. 기술 구현은 [FastAPI 정적 파일 문서](https://fastapi.tiangolo.com/tutorial/static-files/)와 [MDN Fetch 문서](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)를 참고했습니다.
 
 실제 AI 화면 검증·캡처는 아직 남아 있습니다.

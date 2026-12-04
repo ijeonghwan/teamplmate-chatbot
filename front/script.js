@@ -1,5 +1,5 @@
 "use strict";
-// 수업의 fetch + async/await 흐름을 유지합니다. 외부 문자열은 textContent로만 출력합니다.
+// fetch + async/await로 서버와 통신합니다. 외부 문자열은 textContent로만 출력합니다.
 const $ = (selector) => document.querySelector(selector);
 const storageKey = "teammate-chat-v1";
 const state = { mode: "rag", busy: false, health: null, messages: [], activeRefs: [] };
