@@ -77,7 +77,7 @@ chatbot_pjt_jeonghwan_hana/
 │  ├─ main.py                  # 기존 5개 API + 문서 삭제 API + 프론트 정적 제공
 │  ├─ engine.py                # 임베딩, 검색, AI 생성
 │  ├─ settings.py
-│  ├─ document_utils.py        # 제공 코드의 문서 읽기·청킹 활용
+│  ├─ document_utils.py        # 문서 읽기·청킹
 │  ├─ requirements.txt
 │  ├─ .env.example
 │  └─ data/                    # 직접 작성한 가상 팀 기록 5개
@@ -153,4 +153,4 @@ flowchart LR
 
 수업 제공 `Live/servers/document_utils.py`를 재사용하고 서버의 API·RAG 흐름을 확장했습니다. 제공 자료 PDF는 제출 폴더에 재배포하지 않습니다. 기술 구현은 [FastAPI 정적 파일 문서](https://fastapi.tiangolo.com/tutorial/static-files/)와 [MDN Fetch 문서](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)를 참고했습니다.
 
-코드는 2026-10-30 원격 저장소(lab.ssafy.com)의 `main` 브랜치에 push했습니다. 과제 제출 절차와 실제 AI 화면 검증·캡처는 아직 남아 있습니다.
+실제 AI 화면 검증·캡처는 아직 남아 있습니다.

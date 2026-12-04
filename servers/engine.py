@@ -1,4 +1,4 @@
-"""제공 코드의 청킹 → 임베딩 → Chroma/NumPy 검색 흐름을 확장합니다.
+"""청킹 → 임베딩 → Chroma/NumPy 검색 흐름을 구현합니다.
 
 demo: 문자 n-gram을 해시한 로컬 벡터. 의미 임베딩/생성형 AI가 아닙니다.
 live: GMS 임베딩 + Responses API. 변경된 문서만 다시 임베딩합니다.
